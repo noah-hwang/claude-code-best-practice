@@ -15,7 +15,7 @@ Fetch the current temperature for Dubai, UAE and create a visual SVG weather car
 
 You MUST complete this command by delegating to the `weather-agent` subagent. You are forbidden from:
 
-- Fetching weather data yourself via Bash, WebFetch, or any other tool
+- Fetching weather data yourself via Bash, WebFetch, or any other tool (except Playwright MCP for browser automation)
 - Skipping Step 1 (the user's unit preference is required input to the agent)
 - Calling `weather-svg-creator` before the agent returns a temperature
 
